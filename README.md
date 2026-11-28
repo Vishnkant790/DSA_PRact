@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/Vishnkant790/DSA_PRact/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/Vishnkant790/DSA_PRact/tree/master/0347-top-k-frequent-elements) |
 | [0416-partition-equal-subset-sum](https://github.com/Vishnkant790/DSA_PRact/tree/master/0416-partition-equal-subset-sum) |
+| [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Vishnkant790/DSA_PRact/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0494-target-sum](https://github.com/Vishnkant790/DSA_PRact/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/Vishnkant790/DSA_PRact/tree/master/0518-coin-change-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/Vishnkant790/DSA_PRact/tree/master/0560-subarray-sum-equals-k) |
@@ -190,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Vishnkant790/DSA_PRact/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/Vishnkant790/DSA_PRact/tree/master/0451-sort-characters-by-frequency) |
+| [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Vishnkant790/DSA_PRact/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [1921-eliminate-maximum-number-of-monsters](https://github.com/Vishnkant790/DSA_PRact/tree/master/1921-eliminate-maximum-number-of-monsters) |
 ## Heap (Priority Queue)
 |  |
@@ -242,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0045-jump-game-ii](https://github.com/Vishnkant790/DSA_PRact/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Vishnkant790/DSA_PRact/tree/master/0055-jump-game) |
+| [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Vishnkant790/DSA_PRact/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [1921-eliminate-maximum-number-of-monsters](https://github.com/Vishnkant790/DSA_PRact/tree/master/1921-eliminate-maximum-number-of-monsters) |
 ## Matrix
 |  |
